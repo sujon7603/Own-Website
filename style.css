@@ -1,0 +1,632 @@
+zl/*  COMMON CSS*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.max-width {
+    max-width: 1300px;
+    padding: 0 80px;
+    margin: auto;
+}
+
+/*  ALL SIMILAR CSS  */
+
+section {
+    padding: 100px 0;
+}
+
+section .title {
+    position: relative;
+    font-family: 'Ubuntu', sans-serif;
+    text-align: center;
+    padding-bottom: 20px;
+    margin-bottom: 60px;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+section .title::before {
+    content: "";
+    width: 180px;
+    height: 3px;
+    background: #fff;
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+section .title::after {
+    content: "what i provide";
+    background: #111;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 20px;
+    color: crimson;
+    padding: 5px;
+}
+
+
+/*  NAVBAR CSS  */
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    padding: 30px 0px;
+    font-family: 'Ubuntu', sans-serif;
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.navbar.sticky {
+    padding: 15px 0;
+    background: crimson;
+}
+.navbar.sticky .logo img{
+    width: 10%;
+    border-radius: 10px
+}
+.navbar.sticky .menu{
+    margin-bottom: 0px;
+}
+
+.navbar.sticky .logo a span {
+    color: #fff;
+}
+
+.navbar .max-width {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar .logo img{
+    width: 15%;
+    box-shadow: 15px 10px 20px rgba(103, 168, 153, 0.59);
+    margin-left: 5%;
+    border-bottom-left-radius: 30px;
+    border-top-right-radius: 30px
+}
+.navbar .logo img:hover{
+    cursor: pointer;
+}
+.navbar .logo a {
+    color: #fff;
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.navbar .logo a span {
+    color: crimson;
+    transition: all 0.3s ease;
+}
+.navbar .menu{
+    margin-bottom: 50px;
+}
+.navbar .menu li {
+    list-style: none;
+    display: inline-block;
+}
+
+.navbar .menu li a {
+    display: block;
+    color: #fff;
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar .menu li a:hover {
+    color: crimson;
+}
+
+.navbar.sticky .menu li a:hover {
+    color: #ddd;
+}
+
+.btn {
+    color: #fff;
+    font-size: 35px;
+    cursor: pointer;
+    display: none;
+}
+
+.scroll{
+    position: fixed;
+    height: 45px;
+    width: 42px;
+    background: crimson;
+    right: 30px;
+    bottom: 30px;
+    text-align: center;
+    line-height: 45px;
+    color: #111;
+    z-index: 9999;
+    font-size: 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+}
+.scroll.show{
+    bottom: 30px;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+
+
+/*  HOME CSS  */
+
+.home {
+    display: flex;
+    background: linear-gradient(rgba(50, 77, 168, 0.33),rgba(59, 50, 168, 0.63)),url(img/sujon%201.jpeg) no-repeat top;
+    background-size: cover;
+    height: 100vh;
+    color: #fff;
+    min-height: 500px;
+    font-family: 'Ubuntu', sans-serif;
+    background-attachment: fixed;
+    background-position: top center;
+}
+
+.home .max-width {
+    margin: auto 0 auto 40px;
+}
+
+.home .home-content .text-1 {
+    font-size: 27px;
+}
+
+.home .home-content .text-2 {
+    font-size: 65px;
+    font-weight: 600;
+    margin-left: -3px;
+}
+
+.home .home-content .text-3 {
+    font-size: 40px;
+    margin: 5px 0;
+}
+
+.home .home-content .text-3 span {
+    color: rgb(189, 220, 20);
+    font-weight: 500;
+}
+
+.home .home-content a {
+    display: inline-block;
+    color: #fff;
+    background: crimson;
+    padding: 12px 36px;
+    margin-top: 20px;
+    border: 2px solid crimson;
+    border-radius: 6px;
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+
+.home .home-content a:hover {
+    background: none;
+    color: crimson;
+}
+
+/*  ABOUT CSS  */
+
+.about {
+    font-family: 'poppins', sans-serif;
+}
+.about .title::before {
+    background: #111;
+}
+.about .title::after {
+    background: #fff;
+    content: "who i am";
+}
+.about .about-content{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.about .about-content .left{
+    width: 45%;
+}
+.about .about-content .left img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50px;
+    transition: 0.8s;
+}
+
+.about .about-content .left img:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.about .about-content .right{
+    width: 55%;
+}
+.about .about-content .right .text{
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.about .about-content .right .text span{
+    color: crimson;
+    text-transform: capitalize;
+}
+.about .about-content .right p{
+    text-align: justify;
+}
+.about .about-content .right a{
+    display: inline-block;
+    color: #fff;
+    background: crimson;
+    padding: 8px 20px;
+    margin-top: 20px;
+    border: 2px solid crimson;
+    border-radius: 6px;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+.about .about-content .right a:hover{
+    color: crimson;
+    background: none;
+    font-weight: 500;
+}
+
+
+/*  Service CSS  */
+
+.service {
+    font-family: 'poppins', sans-serif;
+    background: #111;
+    color: #fff;
+    overflow: hidden;
+}
+.service .box{
+    transition: all 0.8s ease;
+}
+.service .card:hover .box{
+    transform: scale(1.05);
+}
+.service .card{
+    width: slac
+}
+.service .card:hover{
+    background: crimson;
+}
+.service .card:hover i{
+    color: #fff;
+}
+.service .card{
+    width: 31%;
+    background: #222;
+    padding: 20px 25px;
+    text-align: center;
+    border-radius: 6px;
+    float: left;
+    margin-left: 2%;
+    cursor: pointer;
+     transition: all 0.3s ease;
+}
+.service .card i{
+    font-size: 50px;
+    color: crimson;
+    transition: all 0.3s ease;
+}
+.service .card .text{
+    font-size: 22px;
+    margin: 10px 0px;
+    font-weight: 500;
+}
+
+/*  Skill  CSS  */
+
+.skill{
+    overflow: hidden
+}
+.skill .title::before {
+    background: #111;
+}
+.skill .title::after {
+    content: "what i know";
+    background: #fff;
+}
+.skill .colomn{
+    width: 50%;
+    float: left;
+    padding: 20px;
+}
+.skill .colomn .text{
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.skill .colomn p{
+    font-size: 18px;
+    font-weight: 500;
+    text-align: justify
+}
+.skill .skill-content .left a{
+    display: inline-block;
+    color: #fff;
+    background: crimson;
+    padding: 8px 16px;
+    margin-top: 15px;
+    border: 2px solid crimson;
+    border-radius: 6px;
+    font-size: 17px;
+    transition: all 0.3s ease;
+}
+.skill .skill-content .left a:hover{
+    color: crimson;
+    background: none;
+    font-weight: 500;
+}
+.skill .skill-content .right .bars{
+    margin-bottom: 15px;;
+}
+.skill .skill-content .right .info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2px;
+}
+.skill .skill-content .right .line{
+    height: 4px;
+    width: 100%;
+    background: lightgray;
+    position: relative
+}
+.skill .skill-content .right .line::before{
+    content: "";
+    position: absolute;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: crimson;
+}
+.skill-content .right .html::before{
+    width: 95%
+}
+.skill-content .right .css::before{
+    width: 90%
+}
+.skill-content .right .java::before{
+    width: 80%
+}
+.skill-content .right .php::before{
+    width: 70%
+}
+.skill-content .right .mysql::before{
+    width: 55%
+}
+
+
+/*  Team CSS  */
+
+.team{
+    background: #111;
+    color: #fff;
+}
+.team .title::before {
+    background: #fff;
+}
+.team .title::after {
+    content: "who with me";
+    background: #111;
+}
+.team .carousel .card {
+    background: #222;
+    border-radius: 6px;
+    padding: 25px 35px;
+    text-align: center;
+}
+.team .carousel .card:hover {
+    background: crimson;
+}
+.team .carousel .card .box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.team .carousel .card:hover .box {
+    transform: scale(1.05);
+}
+.team .carousel .card .box .text{
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    letter-spacing: 2px
+}
+.team .carousel .card img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid crimson;
+}
+.team .carousel .card:hover img{
+    background: #fff;
+}
+.owl-dots{
+    margin-top: 20px;
+    text-align: center;
+}
+.owl-dot{
+    height: 13px;
+    width: 13px;
+    margin: 0 5px;
+    outline: none!important;
+    border-radius: 50%;
+    border: 2px solid crimson!important;
+}
+.owl-dot.active{
+    width: 35px;
+    border-radius: 14px;
+}
+.owl-dot.active,
+.owl-dot:hover{
+    background: crimson;
+}
+
+
+
+/*  Contact CSS  */
+
+.contact{
+    font-family: 'poppins', sans-serif;
+    overflow: hidden;
+}
+.contact .title::before {
+    background: #111;
+}
+.contact .title::after {
+    content: "get in touch";
+    background: #fff;
+}
+.contact .contact-content .coloum{
+    width: 49%;
+    float: left
+}
+.contact-content .left{
+    margin-right: 2%;
+}
+.contact-content .left p{
+    font-weight: 600;
+    font-size: 20px;
+}
+.contact-content .left .text{
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: 400;
+}
+.contact-content .row{
+    display: flex;
+    height: 65px;
+    align-items: center;
+}
+.contact-content .row i{
+    margin-right: 25px;
+    color: crimson;
+    font-size: 25px;
+}
+.contact-content .info .head{
+    font-weight: 500;
+}
+.contact-content .info .sub-title{
+    color: #333;
+}
+.contact .right .text{
+    margin-bottom: 15px;
+    font-weight: 500;
+    font-size: 20px;
+}
+.contact .right form .fields{
+    display: flex;
+}
+.contact .right form .field,
+.contact .right form .fields .field{
+    height: 45px;
+    width: 100%;
+    margin-bottom: 15px
+}
+.contact .right form .name{
+    margin-right: 10px;
+}
+.contact .right form .email{
+    margin-left: 10px;
+}
+.contact .right form .textarea{
+    height: 80px;
+    width: 100%;
+}
+.contact .right form .field textarea{
+    resize: none;
+    
+}
+.contact .right form .field input,
+.contact .right form .textarea textarea{
+    height: 100%;
+    width: 100%;
+    border: 1px solid lightgrey;
+    border-radius: 6px;
+    outline: none;
+    padding: 0 15px;
+    font-size: 17px;
+}
+.contact .right form .button{
+    height: 47px;
+    width: 170px;
+}
+.contact .right form .button button{
+    width: 100%;
+    height: 100%;
+    border: 2px solid crimson;
+    background: crimson;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 6px;
+}
+.contact .right form .button:hover button{
+    background: none;
+    
+}
+
+
+/*  Footer CSS  */
+
+.footer{
+    overflow: hidden;
+    background: #111;
+    padding: 20px 23px;
+    color: #fff;
+}
+.footer span a{
+    color: crimson;
+    text-decoration: none;
+}
+.footer span a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
